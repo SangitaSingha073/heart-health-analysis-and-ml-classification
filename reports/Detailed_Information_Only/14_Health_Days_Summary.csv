@@ -1,0 +1,5 @@
+,PhysicalHealthDays,PhysicalHealthDays,PhysicalHealthDays,MentalHealthDays,MentalHealthDays,MentalHealthDays
+,count,mean,median,count,mean,median
+HeartAttackFlag,,,,,,
+0,407324,4.021997230705777,0.0,408870,4.310362706972876,0.0
+1,24146,9.394226787045474,2.0,24405,5.394099569760295,0.0

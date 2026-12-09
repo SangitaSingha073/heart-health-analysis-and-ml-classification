@@ -1,0 +1,230 @@
+HEART HEALTH DATA ANALYSIS
+
+Original records: 445,132
+Known heart attack responses: 442,067
+Reported heart attack percentage: 5.68%
+
+INTERPRETATION
+Results describe self-reported history among dataset respondents. They are unweighted associations, not population estimates, causal effects or future risk predictions. Missing categories are excluded from their respective comparisons.
+
+01 Missing Values
+ Missing_Count  Missing_Percent
+         82516            18.54
+         77040            17.31
+         66127            14.86
+         56046            12.59
+         50764            11.40
+         50623            11.37
+         48806            10.96
+         47121            10.59
+         46574            10.46
+         42078             9.45
+         35660             8.01
+         35462             7.97
+         28652             6.44
+         25656             5.76
+         24240             5.45
+         24012             5.39
+         23915             5.37
+         21564             4.84
+         20647             4.64
+         14057             3.16
+         11360             2.55
+         10927             2.45
+          9079             2.04
+          9067             2.04
+          8308             1.87
+          5453             1.23
+          4405             0.99
+          3143             0.71
+          3065             0.69
+          3065             0.69
+          2812             0.63
+          2633             0.59
+          2219             0.50
+          1926             0.43
+          1773             0.40
+          1557             0.35
+          1198             0.27
+          1093             0.25
+          1087             0.24
+             0             0.00
+             0             0.00
+
+02 Outcome Summary
+Response  Count  Percentage
+      No 416959       94.32
+     Yes  25108        5.68
+
+03 Age Analysis
+    AgeCategory  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+   Age 18 to 24              26798                 122                     0.46
+   Age 25 to 29              21901                 119                     0.54
+   Age 30 to 34              25695                 187                     0.73
+   Age 35 to 39              28385                 318                     1.12
+   Age 40 to 44              29792                 445                     1.49
+   Age 45 to 49              28405                 728                     2.56
+   Age 50 to 54              33461                1250                     3.74
+   Age 55 to 59              36628                1960                     5.35
+   Age 60 to 64              44208                2890                     6.54
+   Age 65 to 69              46808                3700                     7.90
+   Age 70 to 74              43199                4216                     9.76
+   Age 75 to 79              32242                3789                    11.75
+Age 80 or older              35738                5024                    14.06
+
+04 Sex Analysis
+   Sex  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+Female             234519                9691                     4.13
+  Male             207548               15417                     7.43
+
+05 Smoking Analysis
+                         SmokerStatus  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+Current smoker - now smokes every day              35682                3178                     8.91
+                        Former smoker             113009                9763                     8.64
+Current smoker - now smokes some days              13822                 978                     7.08
+                         Never smoked             244613                9305                     3.80
+
+06 Activity Analysis
+PhysicalActivities  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+                No             105317                9732                     9.24
+               Yes             335778               15285                     4.55
+
+07 BMI Analysis
+        BMIRange  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+      Below 18.5               6700                 385                     5.75
+18.5 to below 25             116324                5367                     4.61
+  25 to below 30             139216                8391                     6.03
+    30 and above             131717                8892                     6.75
+
+08 State Analysis
+               State  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+       West Virginia               4945                 444                     8.98
+            Arkansas               5241                 454                     8.66
+             Florida              13282                1018                     7.66
+       New Hampshire               6706                 500                     7.46
+            Oklahoma               5707                 412                     7.22
+            Kentucky               4004                 289                     7.22
+           Tennessee               5234                 371                     7.09
+               Maine              10584                 750                     7.09
+             Arizona              10089                 708                     7.02
+             Alabama               4475                 312                     6.97
+                Ohio              16394                1136                     6.93
+        South Dakota               7378                 493                     6.68
+            Nebraska               7428                 488                     6.57
+          New Mexico               4727                 306                     6.47
+            Missouri               7382                 469                     6.35
+             Indiana              10378                 651                     6.27
+              Nevada               3164                 197                     6.23
+        North Dakota               4128                 257                     6.23
+           Louisiana               5587                 344                     6.16
+             Georgia               9163                 564                     6.16
+             Montana               7011                 427                     6.09
+             Wyoming               4123                 250                     6.06
+               Texas              14129                 852                     6.03
+      South Carolina               9967                 589                     5.91
+            Michigan               9958                 583                     5.85
+        Rhode Island               5847                 335                     5.73
+              Kansas              11179                 640                     5.73
+           Wisconsin              11210                 641                     5.72
+            Virginia              10353                 589                     5.69
+                Guam               2243                 123                     5.48
+              Alaska               5809                 318                     5.47
+             Vermont               8766                 477                     5.44
+         Mississippi               4220                 228                     5.40
+            Maryland              16299                 878                     5.39
+        Pennsylvania               4558                 240                     5.27
+               Idaho               6247                 326                     5.22
+            Delaware               3969                 206                     5.19
+              Oregon               5736                 292                     5.09
+                Iowa               8882                 450                     5.07
+         Puerto Rico               5501                 276                     5.02
+      North Carolina               4478                 219                     4.89
+            New York              17631                 839                     4.76
+          Washington              25997                1230                     4.73
+       Massachusetts              10958                 508                     4.64
+         Connecticut               9702                 443                     4.57
+           Minnesota              16738                 753                     4.50
+                Utah               9773                 421                     4.31
+              Hawaii               7705                 322                     4.18
+          New Jersey               8154                 339                     4.16
+            Illinois               4033                 166                     4.12
+          California              10853                 443                     4.08
+            Colorado               9310                 371                     3.98
+      Virgin Islands               1514                  60                     3.96
+District of Columbia               3218                 111                     3.45
+
+09 Sleep Analysis
+  SleepGroup  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+   1–5 hours              47989                4061                     8.46
+  >5–6 hours              95313                5082                     5.33
+  >6–8 hours             257007               12197                     4.75
+ >8–10 hours              31409                2571                     8.19
+>10–24 hours               5153                 680                    13.20
+
+10 General Health Analysis
+GeneralHealth  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+    Excellent              71623                1097                     1.53
+         Fair              59528                7228                    12.14
+         Good             142550                8295                     5.82
+         Poor              19304                4161                    21.56
+    Very good             147967                4214                     2.85
+
+11 Diabetes Analysis
+                            HadDiabetes  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage
+                                     No             366668               15473                     4.22
+No, pre-diabetes or borderline diabetes              10211                 785                     7.69
+                                    Yes              60559                8662                    14.30
+Yes, but only during pregnancy (female)               3816                 111                     2.91
+
+12 Other Conditions
+ HeartAttackFlag  Known_Condition_Responses  Condition_Yes  Condition_Percentage             Condition Heart_Attack_History
+               0                     414600        14240.0                  3.43             HadAngina                   No
+               1                      23879        11908.0                 49.87             HadAngina                  Yes
+               0                     416091        13960.0                  3.36             HadStroke                   No
+               1                      24906         4936.0                 19.82             HadStroke                  Yes
+               0                     415629        61366.0                 14.76             HadAsthma                   No
+               1                      25001         4783.0                 19.13             HadAsthma                  Yes
+               0                     415341        29228.0                  7.04               HadCOPD                   No
+               1                      24888         5939.0                 23.86               HadCOPD                  Yes
+               0                     415557        16460.0                  3.96      HadKidneyDisease                   No
+               1                      24896         3599.0                 14.46      HadKidneyDisease                  Yes
+               0                     414717        84351.0                 20.34 HadDepressiveDisorder                   No
+               1                      24929         6374.0                 25.57 HadDepressiveDisorder                  Yes
+               0                     414795       135371.0                 32.64          HadArthritis                   No
+               1                      24959        14526.0                 58.20          HadArthritis                  Yes
+
+13 Age Sex Analysis
+    AgeCategory    Sex  Total_Respondents  Heart_Attack_Cases  Heart_Attack_Percentage  Small_Group
+   Age 18 to 24 Female              11701                  40                     0.34        False
+   Age 18 to 24   Male              15097                  82                     0.54        False
+   Age 25 to 29 Female              10385                  52                     0.50        False
+   Age 25 to 29   Male              11516                  67                     0.58        False
+   Age 30 to 34 Female              12904                  77                     0.60        False
+   Age 30 to 34   Male              12791                 110                     0.86        False
+   Age 35 to 39 Female              14522                 141                     0.97        False
+   Age 35 to 39   Male              13863                 177                     1.28        False
+   Age 40 to 44 Female              15536                 184                     1.18        False
+   Age 40 to 44   Male              14256                 261                     1.83        False
+   Age 45 to 49 Female              14938                 305                     2.04        False
+   Age 45 to 49   Male              13467                 423                     3.14        False
+   Age 50 to 54 Female              17849                 502                     2.81        False
+   Age 50 to 54   Male              15612                 748                     4.79        False
+   Age 55 to 59 Female              19424                 780                     4.02        False
+   Age 55 to 59   Male              17204                1180                     6.86        False
+   Age 60 to 64 Female              24052                1065                     4.43        False
+   Age 60 to 64   Male              20156                1825                     9.05        False
+   Age 65 to 69 Female              25243                1281                     5.07        False
+   Age 65 to 69   Male              21565                2419                    11.22        False
+   Age 70 to 74 Female              23368                1458                     6.24        False
+   Age 70 to 74   Male              19831                2758                    13.91        False
+   Age 75 to 79 Female              18165                1437                     7.91        False
+   Age 75 to 79   Male              14077                2352                    16.71        False
+Age 80 or older Female              21583                2228                    10.32        False
+Age 80 or older   Male              14155                2796                    19.75        False
+
+PHYSICAL AND MENTAL HEALTH DAYS
+                PhysicalHealthDays              MentalHealthDays             
+                             count  mean median            count  mean median
+HeartAttackFlag                                                              
+0                           407324  4.02    0.0           408870  4.31    0.0
+1                            24146  9.39    2.0            24405  5.39    0.0
